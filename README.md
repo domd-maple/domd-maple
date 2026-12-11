@@ -57,6 +57,5 @@ Software engineering, production and application support, data engineering, data
 
 ### Connect
 
-<!-- TODO: add your LinkedIn URL -->
 - LinkedIn: www.linkedin.com/in/manjari-doshi
 - GitHub: [@domd-maple](https://github.com/domd-maple)
