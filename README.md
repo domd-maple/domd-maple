@@ -1,4 +1,4 @@
-## Hi, I'm domd-maple
+## Hi, I'm Manjari Doshi
 
 Software engineer with **11 years of experience** building and supporting production systems in **financial services**: FX trading, cash investment and payment processing. I'm now applying that background to **modern data engineering**, using Python, SQL, Airflow and cloud data platforms.
 
